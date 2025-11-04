@@ -1,0 +1,54 @@
+<section>
+    <div class="container mt-5">
+        <div class="row">
+
+            <div class="col-md-6 col-sm-12">
+                <h2 style="text-align: center;">Edit Product</h2>
+                <form action="/admin/edit-product/{{product._id}}" style="width: 100%;" method="POST" enctype="multipart/form-data">
+                    <label for="title">Name</label>
+                    <input type="text" name="title" placeholder="Product Name" class="form-control"
+                        value="{{product.title}}" required><br>
+
+                    <label for="discription">Discription</label>
+                    <input type="text" name="discription" placeholder="Product Discription" class="form-control"
+                        value="{{product.discription}}" required><br>
+
+                    <label for="category">Category</label>
+                    <select name="category" class="form-select" required>
+                        <option value="{{product.category}}">{{product.category}}</option>
+                        <hr>
+                        <option value="Mobile">Mobile</option>
+                        <option value="Lap Top">Lap Top</option>
+                        <option value="Watches">Watches</option>
+                        <option value="Speaker">Speaker</option>
+                        <option value="headphone">Head Phones</option>
+                        <option value="accessories">Accessories</option>
+                    </select><br>
+
+                    <label for="price">Price</label>
+                    <input type="number" name="price" placeholder="Product Price" value="{{product.price}}"
+                        class="form-control" required><br>
+
+                    <label for="image">Image</label>
+                    <input type="file" name="image" class="form-control" onchange="viewImage(event)"><br>
+
+                    <input type="submit" value="submit" class="form-control btn btn-success">
+
+                </form>
+            </div>
+            <div class="col-md-3">
+                <h2 style="text-align: center;" class="mt-5">Product Image</h2>
+                <div class="image">
+                    <div class="row">
+                        <div class="container pb-5 mb-5 mr-5">
+                            <img src="/productsImage/{{product._id}}.jpeg" style="width: 450px; height: auto;" alt="" id="imgView" class="pb-5 mb-5 p-5 mr-5">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+
+            </div>
+        </div>
+    </div>
+</section>

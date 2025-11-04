@@ -1,0 +1,149 @@
+<section>
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-sm-12 col-md-6 pt-5">
+                <h2 class="text-center text-success pt-5 mt-5"><b>Place Order</b></h2>
+                <div class="form">
+                    <form id="checkout-form">
+
+                        <div class="form-group pt-5 w-75 mx-auto">
+                            <div class="row g-3">
+                                <div class="col">
+                                    <input type="text" name="fname" placeholder="First Name" class="form-control" required>
+                                </div>
+                                <div class="col">
+                                    <input type="text" name="lname" placeholder="Last Name" class="form-control">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-group w-75 mx-auto">
+                            <input type="text" name="address" placeholder="Address" class="form-control" required>
+                        </div>
+
+                        <div class="form-group w-75 mx-auto">
+                            <input type="text" name="address2" placeholder="Apartment, suite, etc. (optional)"
+                                class="form-control">
+                        </div>
+
+                        <div class="form-group w-75 mx-auto">
+                            <div class="row g-3">
+                                <div class="col">
+                                    <input type="text" name="city" placeholder="City" class="form-control" required>
+                                </div>
+                                <div class="col">
+                                    <input type="text" name="state" placeholder="State" class="form-control" required>
+                                </div>
+                                <div class="col">
+                                    <input type="tel" name="pincode" placeholder="Pin Code" class="form-control" required>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-group w-75 mx-auto">
+                            <input type="tel" placeholder="Phone" class="form-control" name="phone" required>
+                        </div>
+
+                        <div class="form-group w-75 mx-auto">
+                            <input type="text" class="form-control" name="user" value="{{user._id}}" hidden>
+                        </div>
+
+                        <div class="form-check w-75 mx-auto">
+                            <input type="checkbox" class="form-check-input" id="gridCheck" name="terms" checked
+                                required>
+                            <label for="gridCheck" class="form-check-label">agree terms and conditions</label>
+                        </div>
+
+                        <br>
+
+                        <div class="w-75 mx-auto">
+                            <h3 class="float-left opacity-75">Payment</h3>
+                        </div>
+                        <br>
+                        <br>
+
+                        <div class="form-group w-75 mx-auto">
+                            <div class="row">
+                                <div class="col">
+                                    <label class="radio-inline form-control">
+                                        <input type="radio" class="form-check-input" name="payment-method" value="COD"
+                                            checked><span class="pl-2"><b><svg xmlns="http://www.w3.org/2000/svg"
+                                                    width="16" height="16" fill="currentColor" class="bi bi-wallet2"
+                                                    viewBox="0 0 16 16">
+                                                    <path
+                                                        d="M12.136.326A1.5 1.5 0 0 1 14 1.78V3h.5A1.5 1.5 0 0 1 16 4.5v9a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 0 13.5v-9a1.5 1.5 0 0 1 1.432-1.499zM5.562 3H13V1.78a.5.5 0 0 0-.621-.484zM1.5 4a.5.5 0 0 0-.5.5v9a.5.5 0 0 0 .5.5h13a.5.5 0 0 0 .5-.5v-9a.5.5 0 0 0-.5-.5z" />
+                                                </svg></b> Cash On Delivery</span>
+                                    </label>
+                                </div>
+                                <div class="col">
+                                    <label class="radion-inline form-control">
+                                        <input type="radio" class="form-check-input" name="payment-method"
+                                            value="ONLINE"><span class="pl-2"><b><svg xmlns="http://www.w3.org/2000/svg"
+                                                    width="16" height="16" fill="currentColor" class="bi bi-bank2"
+                                                    viewBox="0 0 16 16">
+                                                    <path
+                                                        d="M8.277.084a.5.5 0 0 0-.554 0l-7.5 5A.5.5 0 0 0 .5 6h1.875v7H1.5a.5.5 0 0 0 0 1h13a.5.5 0 1 0 0-1h-.875V6H15.5a.5.5 0 0 0 .277-.916zM12.375 6v7h-1.25V6zm-2.5 0v7h-1.25V6zm-2.5 0v7h-1.25V6zm-2.5 0v7h-1.25V6zM8 4a1 1 0 1 1 0-2 1 1 0 0 1 0 2M.5 15a.5.5 0 0 0 0 1h15a.5.5 0 1 0 0-1z" />
+                                                </svg></b> UPI</span>
+                                    </label>
+                                </div>
+                                <div class="col">
+                                    <label class="radion-inline form-control">
+                                        <input type="radio" class="form-check-input" name="payment-method"
+                                            value="CARD"><span class="pl-2"><b><svg xmlns="http://www.w3.org/2000/svg"
+                                                    width="16" height="16" fill="currentColor"
+                                                    class="bi bi-credit-card-2-back" viewBox="0 0 16 16">
+                                                    <path
+                                                        d="M11 5.5a.5.5 0 0 1 .5-.5h2a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1-.5-.5z" />
+                                                    <path
+                                                        d="M2 2a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2zm13 2v5H1V4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1m-1 9H2a1 1 0 0 1-1-1v-1h14v1a1 1 0 0 1-1 1" />
+                                                </svg></b> Credit Card</span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form-group w-75 mx-auto">
+                            <input type="submit" value="Place Order" class="btn btn-success form-control">
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <div class="col-md-6 p-5">
+                <h2 class="text-center text-success pt-5 mt-5"><b>Order Summary</b></h2>
+                <div class="container-fluid">
+                    <div class="row">
+                        <div class="col-md-12">
+                            <table class="table table-hover table-success mt-5">
+                                <thead>
+                                    <tr>
+                                        <th scope="col">Item</th>
+                                        <th scope="col">Name</th>
+                                        <th scope="col">Quantity</th>
+                                        <th scope="col">Price</th>
+                                        <th scope="col">Sub Total</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    {{#each products}}
+                                    <tr>
+                                        <td><img style="width: 70px; height: 70px;"
+                                                src="/productsImage/{{this.product._id}}.jpeg" alt=""></td>
+                                        <td>{{this.product.title}}</td>
+                                        <td>{{this.quantity}}</td>
+                                        <td>₹{{this.product.price}}</td>
+                                        <td>₹{{multiply this.product.price this.quantity}}<br><b
+                                                style="font-size: 14px;font-family: Verdana, Geneva, Tahoma, sans-serif;">TAX:0.00</b>
+                                        </td>
+                                    </tr>
+                                    {{/each}}
+                                </tbody>
+                            </table>
+                            <hr>
+                            <h4 class="text-center">Total Price ₹{{total}}</h4>
+                            <hr>
+                            <hr>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+</section>

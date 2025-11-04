@@ -1,0 +1,65 @@
+<header>
+  <nav class="navbar navbar-expand-lg w-100 top-0" style="position: fixed;z-index: 1000;backdrop-filter: blur(50px);">
+    <div class="container-fluid">
+      <button class="navbar-toggler font-24" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll"
+        aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <a class="navbar-brand mr-auto pl-2 text-danger" href="/admin"><b>Shopping Cart</b></a>
+
+
+      <a href="/Cart" class="text-success ml-auto pl-4"><svg xmlns="http://www.w3.org/2000/svg" width="25" height="25"
+          fill="currentColor" class="bi bi-cart3" viewBox="0 0 16 16">
+          <path
+            d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .49.598l-1 5a.5.5 0 0 1-.465.401l-9.397.472L4.415 11H13a.5.5 0 0 1 0 1H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5M3.102 4l.84 4.479 9.144-.459L13.89 4zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2m7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2" />
+        </svg></a><a href="/Cart"><span class="badge badge-success rounded-pill mb-3" id="cart-count">{{cartCount}}</span></a>
+
+
+      <div class="collapse navbar-collapse" id="navbarScroll">
+        <ul class="navbar-nav mx-auto my-2 my-lg-0 navbar-nav-scroll" style="--bs-scroll-height: 500px;">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="/">Home</a>
+          </li>
+
+          <li class="nav-item dropdown"><a class="nav-link active dropdown-toggle" href="#" role="button"
+              data-bs-toggle="dropdown" aria-expanded="false">Category</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="/">Mobiles</a></li>
+              <li><a class="dropdown-item" href="/">LapTops</a></li>
+              <li><a class="dropdown-item" href="/">Accessories</a></li>
+            </ul>
+          </li>
+
+          {{#if user}}
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="/orders">Orders</a>
+          </li>
+          {{/if}}
+
+        </ul>
+
+        <div class="dropdown mr-2">
+          <button class="btn btn-warning text-white dropdown-toggle" type="button" data-bs-toggle="dropdown"
+            aria-expanded="false">
+            {{#if user}}
+            <b>{{user.name}}</b>
+            {{else}}
+            My Account
+            {{/if}}
+          </button>
+          <ul class="dropdown-menu">
+            {{#if user}}
+            <li><a class="dropdown-item" href="/profile">Profile</a></li>
+            <li><a class="dropdown-item" href="/logout">Logout</a></li>
+            {{else}}
+            <li><a class="dropdown-item" href="/login">Login</a></li>
+            <li><a class="dropdown-item" href="/signup">Sign Up</a></li>
+            {{/if}}
+          </ul>
+        </div>
+
+      </div>
+
+    </div>
+  </nav>
+</header>

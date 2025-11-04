@@ -1,0 +1,50 @@
+<header>
+  <nav class="navbar navbar-expand-lg w-100 top-0" style="position: fixed;z-index: 1000;backdrop-filter: blur(50px);">
+    <div class="container-fluid">
+      <button class="navbar-toggler font-24" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll"
+        aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <a class="navbar-brand mr-auto pl-2 text-danger" href="/">Admin Panel</a>
+
+      <div class="collapse navbar-collapse" id="navbarScroll">
+        <ul class="navbar-nav mx-auto my-2 my-lg-0 navbar-nav-scroll" style="--bs-scroll-height: 500px;">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="/admin">Home</a>
+          </li>
+          <li class="nav-item dropdown"><a class="nav-link active dropdown-toggle" href="#" role="button"
+              data-bs-toggle="dropdown" aria-expanded="false">Products</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="/admin/add-product">Add Products</a></li>
+              <li><a class="dropdown-item" href="/admin">View All Products</a></li>
+              <li><a class="dropdown-item" href="#">Edit Products</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="/admin/orders">Placed
+              Orders</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="/admin/user-data">User Data</a>
+          </li>
+        </ul>
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+            aria-expanded="false">
+            {{#if user}}
+            <b>{{user.name}}</b>
+            {{else}}
+            Undefined
+            {{/if}}
+            </button>
+            <ul class="dropdown-menu">
+              {{#if user}}
+              <li><a class="dropdown-item" href="/logout">Logout</a></li>
+              {{/if}}
+            </ul>
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>

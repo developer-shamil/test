@@ -1,0 +1,18 @@
+<section>
+  <div class="container-fluid">
+    <div class="row m-2 d-flex mx-auto m-auto">
+      {{#each products}}
+        <div class="col-md-2 col-sm-12 pb-4 m-auto">
+          <div class="card" style="width: 18rem;">
+            <img src="/productsImage/{{_id}}.jpeg" class="card-img-top" style="height: 17rem;" alt="..." />
+            <div class="card-body">
+              <h4 class="card-title">{{title}}</h4>
+              <h5 class="card-title">₹{{price}}</h5>
+              <button class="btn btn-primary" onclick="addToCart('{{this._id}}','{{../user}}')">Add To Cart</button>
+            </div>
+          </div>
+        </div>
+      {{/each}}
+    </div>
+  </div>
+</section>

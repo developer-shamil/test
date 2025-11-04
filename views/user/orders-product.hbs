@@ -1,0 +1,19 @@
+<section>
+    <div class="container-fluid">
+        <div class="row">
+            {{#each products}}
+                <div class="col-md-2 col-sm-12 pb-4">
+                    <div class="card" style="width: 18rem;">
+                        <img src="/productsImage/{{this.product._id}}.jpeg" class="card-img-top" style="height: 17rem;"
+                            alt="..." />
+                        <div class="card-body">
+                            <h4 class="card-title">{{this.product.title}}</h4>
+                            <h5 class="card-title">Quantity : {{this.quantity}}</h5>
+                            <p class="card-title"><b>₹{{this.product.price}}</b></p>
+                        </div>
+                    </div>
+                </div>
+            {{/each}}
+        </div>
+    </div>
+</section>

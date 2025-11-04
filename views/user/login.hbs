@@ -1,0 +1,39 @@
+<section class="col-sm-12">
+
+  <div class="row pt-5">
+    <div class="col-md-6 m-auto">
+      <div class="container mt-5 p-3">
+        <h1 class="text-center">Login</h1>
+
+        <div class="form mt-5">
+          <form action="/login" method="post">
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" name="email" placeholder="Enter Your Email" class="form-control" required />
+              {{#if loginErr}}
+              <p style="color: red; padding-left: 10px;"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-exclamation-circle-fill" viewBox="0 0 16 16">
+  <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8 4a.905.905 0 0 0-.9.995l.35 3.507a.552.552 0 0 0 1.1 0l.35-3.507A.905.905 0 0 0 8 4m.002 6a1 1 0 1 0 0 2 1 1 0 0 0 0-2"/>
+</svg>{{loginErr}}</p>
+              {{/if}}
+            </div>
+            <br />
+            <div class="form-group">
+              <label for="password">Password</label>
+              <input type="password" name="password" class="form-control" placeholder="Enter Your Password" />
+              {{#if loginErr}}
+              <p style="color: red; padding-left: 10px;"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-exclamation-circle-fill" viewBox="0 0 16 16">
+  <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8 4a.905.905 0 0 0-.9.995l.35 3.507a.552.552 0 0 0 1.1 0l.35-3.507A.905.905 0 0 0 8 4m.002 6a1 1 0 1 0 0 2 1 1 0 0 0 0-2"/>
+</svg>{{loginErr}}</p>
+              {{/if}}
+            </div>
+            <a href="/signup">Create new account ?</a><br />
+            <button type="submit" class="btn btn-primary mt-3">Login</button>
+
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</section>
