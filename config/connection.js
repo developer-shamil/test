@@ -5,7 +5,7 @@ const state = {
 };
 
 module.exports.connect = function(callback) {
-    const url = "mongodb://localhost:27017/shopping";
+    const url = "mongodb+srv://shamilKP:developer@shopping.oyybqvc.mongodb.net/shopping";
 
     mongoose.connect(url)
         .then((data) => {
